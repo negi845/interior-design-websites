@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DECORE: Best Interior Design Solutions for your Home | Get Free Quotes</title>
+    <link rel="stylesheet" href="icons/css/all.css">
+    <link rel="stylesheet" href="common-style.css">
+    <link rel="stylesheet" href="book-style.css">
+    <link rel="shortcut icon" href="source/DECORE.ico" type="image/x-icon">
+</head>
+<body>
+    <script src="book-code.js"></script>
+    <script src="code.js"></script>
+
+    <div class="banner">
+        <div class="navbar">
+            <img onclick="btn('index.html');" src="source/logo.png" class="logo">
+            <ul>
+                <li><a href="design.html">Design ideas</a></li>
+                <li><a href="how.html">How It Works?</a></li>
+                <li><a href="visit.html">Visit Us</a></li>
+                <li><a href="book.html">Get Quote</a></li>
+            </ul>
+        </div>
+
+        <div class="content">
+            <h1>TALK TO A DESIGNER</h1>
+        </div>
+    </div>
+
+    <div class="up" onclick="totop();">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+    
+    <div class="m1">
+        <div class="d1">
+            <div class="final">
+                <div class="form" id="frm">
+                    <form action="form.php" method="GET">
+                        <input class="inp" id="nam" type="text" name="name" autocomplete="off" required>
+                        <label class="lab" id="lab_nam" for="name">
+                        <span class="spn" id="content-name">Name</span></label>
+                        
+                        <input class="inp" id="email" type="text" name="email" autocomplete="off" required>
+                        <label class="lab" id="lab_email" for="email">
+                        <span class="spn" id="content-email">Email</span></label>
+                        
+                        <input class="inp" id="num" type="text" name="num" min="5" max="10" autocomplete="off" required>
+                        <label class="lab" id="lab_num" for="num">
+                        <span class="spn" id="content-num">Mobile Number</span></label>
+                        
+                        <div>
+                            <input type="checkbox" id="whatsapp" checked>
+                            <label id="lab_chk" for="whatsapp">Send me updates on Whatsapp</label>
+                        </div>
+            
+                        <input class="inp" id="prop" type="text" name="prop" autocomplete="off" required>
+                        <label class="lab" id="lab_prop" for="prop">
+                        <span class="spn" id="content-prop">Looking For...</span></label>
+                    </form>
+                        <button onclick="frmsbm();" id="sub-btn">BOOK ONLINE CONSULTATION</button>
+                </div>
+                <div>
+                    <h2 id="subm">Your details are submitted. <br> Our staff will contact you soon.</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="m2">
+        <div class="t2">
+            <h1>Superior interiors</h1>
+            <p>With stunning designs and professional on-site services, we make dream homes come alive.</p>
+        </div>
+        <div class="d2">
+            <div onclick="btn('show.html?topic=master-bedroom');">
+                <img src="source/book-m2-1.jpg">
+                <h3>Bedroom</h3>
+            </div>
+            <div onclick="btn('show.html?topic=dining-room');">
+                <img src="source/book-m2-2.jpg">
+                <h3>Dining Room</h3>
+            </div>
+            <div onclick="btn('show.html?topic=living-room');">
+                <img src="source/book-m2-3.jpg">
+                <h3>Living Room</h3>
+            </div>
+        </div>
+    </div>
+    <div class="m4">
+        <div class="t4">
+            <h1>FAQs</h1>
+        </div>
+        <div class="d4">
+            <div onclick="showorhide('p1');">
+                <h4>What is an interior designer for?</h4>
+                <p id="p1" style="display:none;"><span><br>Interior designers make indoor spaces functional, safe, and beautiful by determining space requirements and selecting essential and decorative items, such as colors, lighting, and materials.</span></p>
+            </div>
+            <div onclick="showorhide('p2');">
+                <h4>What are things interior designers do?</h4>
+                <p id="p2" style="display:none;"><br>Understanding the role of an Interior Designer.An interior designer can provide initial design concepts and space planning proposals, product and material specifications, as well as coordinate with intersecting trades to manage a project from concept to completion.</p>
+            </div>
+            <div onclick="showorhide('p3');">
+                <h4>How to calculate the cost of interior design?</h4>
+                <p id="p3" style="display:none;"><br>To calculate the cost of interior design, you need to consider the designer's fees (which can be a percentage of the project cost or a flat fee), material costs, labor costs, and potentially other project-specific expenses.</p>
+            </div>
+            <div onclick="showorhide('p4');">
+                <h4>Which furniture is best, wooden or PVC?</h4>
+                <p id="p4" style="display:none;"><br>China is the world's largest furniture exporter, and for good reason. With its immense manufacturing capacity, advanced infrastructure, and competitive labor costs, it is a​​ destination for businesses seeking to produce mass quantities of furniture.</p>
+            </div>
+            <div onclick="showorhide('p5');">
+                <h4>Which wood is strongest for furniture?</h4>
+                <p id="p5" style="display:none;"><br>Teak is widely known for its durability and resistance to fire, water, rot, and fungi. It has a very smooth finish with an oily texture and straight grain. It is one of the strongest and most expensive woods for furniture making. So, if you want to make furniture that will last generations, teak is your best choice</p>
+            </div>
+        </div>
+    </div>
+    <div class="m-last">
+        <div class="last">
+            <div>
+                <h1>Your dream home is just a click away</h1>
+                <button onclick="btn('#');">GET STARTED</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="ftr-m">
+            <div class="ftr-t">
+                <img src="source/logo.png">
+                <ul>
+                    <li><a target="_blank" href="https://api.whatsapp.com/send/?phone=+919205462708&text=Hey There! I am interested in interior designs on website. Can I know more on this?"><i class="fab fa-whatsapp"></i></a></li>
+                    <li><a target="_blank" href="https://www.instagram.com/_ashishnegi/?igsh=M29iMmY1NW9sOWtl#"><i class="fab fa-instagram"></i></i></a></li>
+                </ul>
+            </div>
+            <div class="ftr-d">
+                <div>
+                    <h3>Design ideas</h3>
+                    <ul>
+                        <li><a href="show.html?topic=living-room">Living Rooms</a></li>
+                        <li><a href="show.html?topic=kitchen">Kitchens</a></li>
+                        <li><a href="show.html?topic=master-bedroom">Master Bedrooms</a></li>
+                        <li><a href="show.html?topic=kids-bedroom">Kids Bedrooms</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Locations</h3>
+                    <ul>
+                        <li><a href="https://www.google.com/maps/place/New+Delhi" target="_blank">New Delhi</a></li>
+                        <li><a href="https://www.google.com/maps/place/Mumbai" target="_blank">Mumbai</a></li>
+                        <li><a href="https://www.google.com/maps/place/Kolkata" target="_blank">Kolkata</a></li>
+                        <li><a href="https://www.google.com/maps/place/Bengaluru" target="_blank">Bengaluru</a></li>
+                    </ul>
+                </div><div>
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="book.html">Book A Design</a></li>
+                        <li><a href="visit.html">Visit Us</a></li>
+                        <li><a href="how.html">How It Works?</a></li>
+                        </ul>
+                </div><div>
+                    <h3>Get in touch</h3>
+                    <ul>
+                        <li>Call us</li>
+                        <a href="tel:9205462708">+91 9205462708</a>
+                        <li>Email us</li>
+                        <a href="mailto:Ashishn750@gmail.com">Ashishn750@gmail.com</a>
+                    </ul>
+                </div>
+            </div>
+            <div class="ftr-b">
+                <h2>Design</h2>
+                <p>© 2025 Decore.com | All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
